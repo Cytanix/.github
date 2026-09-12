@@ -1,4 +1,4 @@
-Cytanix is a personal project namespace used for experimenting with bots, automation and service-style software.
+Cytanix Ltd is a UK Registed Limited Company, company number 17382499
 
-This is not a registed company.
+
 Repositories here range from prototypes to paused experiments and are published for transparency and learning.
